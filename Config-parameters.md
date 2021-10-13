@@ -103,23 +103,23 @@ All events receive an AnimatedSprite instance (self) as first argument.
 
 ## `onFrameChangedEvent(self)`
 The event that will be triggered when the animation transitions to the next frame.  
-Guaranteed to be called before [`onLoopFinishedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onLoopFinishedEvent).
+Guaranteed to be called before [`onLoopFinishedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onloopfinishedeventself).
 
 ***
 
 ## `onLoopFinishedEvent(self)`
 The event that will be triggered every time when the animation enters the loop's last frame.  
-Guaranteed to be called after [`onFrameChangedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onFrameChangedEvent).
+Guaranteed to be called after [`onFrameChangedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onframechangedeventself).
 
 ***
 
 ## `onAnimationEndEvent(self)`
 The event that will be raised when this animation state is over.  
-If this animation has [`nextAnimation`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#nextanimation-string-optional) set, next will be called [`onStateChangedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onStateChangedEvent) event from the next animation.  
-Guaranteed to be called after [`onLoopFinishedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onLoopFinishedEvent).
+If this animation has [`nextAnimation`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#nextanimation-string-optional) set, next will be called [`onStateChangedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onstatechangedeventself) event from the next animation.  
+Guaranteed to be called after [`onLoopFinishedEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onloopfinishedeventself).
 
 ***
 
 ## `onStateChangedEvent(self)`
 The event that will be triggered after the animation state changes.  
-Guaranteed to be called after [`onAnimationEndEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onAnimationEndEvent).
+Guaranteed to be called after [`onAnimationEndEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onanimationendeventself).
