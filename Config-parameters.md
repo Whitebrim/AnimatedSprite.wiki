@@ -1,0 +1,94 @@
+## `name` (_string_)
+Name of the state, should be unique, used as id.
+
+***
+
+## `firstFrameIndex` (_integer_ or _string_) [optional]
+Index of the first frame in the imagetable. **Indexing starts from 1!**  
+If initialised with _string_ (name of the state), firstFrameIndex will be the next frame after the last frame from that state.  
+In this case if there are any changes in the imagetable structure, then only the `framesCount` field of the changed states need to be updated in the json config.
+
+***
+
+## `framesCount` (_integer_) [optional]
+How many total frames of animation there are in this animation state. The animation will start with  
+the frame number specified by `firstFrameIndex`, and include [_framesCount_] frames in the animation.  
+If not provided, this state will have all frames till the end of the imagetable.
+
+***
+
+## `animationStartingFrame` (_integer_) [optional]
+Local index of the frame to start animation with. First frame of the state (`firstFrameIndex` frame) will be indexed as **1**.  
+The only one parameter that doesn't use `default` state value when assigned!  
+If not provided, will be **1** if `reverse` is _false_, else will be the last frame.
+
+***
+
+## `reverse` (_boolean_) [optional]
+Default value is _false_.  
+If _true_ then animation will be animated backwards.  
+If `reverse` = _true_, then it's highly recommended to leave `animationStartingFrame` blank,  
+so the system can assign the last frame index by itself.
+
+***
+
+## `loop` (_boolean_ or _integer_) [optional]
+Default value is _true_, _false_ if `nextAnimation` is provided.  
+If _true_, animation will loop endlessly from the last frame to the first  
+If _false_, animation will call `:stopAnimation()` function on the last frame  
+If initialised with _integer_, animation will call `:stopAnimation()` function after provided amount of finished loops.  
+Initialising with _false_ and _1_ gives the same effect.
+
+***
+
+## `yoyo` (_boolean_) [optional]
+Default value is _false_.  
+If _true_, the animation will be played in ping-pong style: _1-2-3-2-1-2-3-2-1_.  
+Finished loops are counted the same way when 'yoyo' is set to _true_.  
+For example an animation with 4 frames, set to loop 2 times would animate _1-2-3-4-3-2-1_ before calling `:stopAnimation()`.
+
+***
+
+## `tickStep` (_number_) [optional]
+Default value is _1_.  
+Speed of the animation, larger value -> slower animation.  
+Amount of frames (fps) between changing sprites.  
+1 = update every frame.
+
+***
+
+## `frameStep` (_integer_) [optional]
+Default value is _1_.  
+Amount of frames to skip between animation updates.  
+If you want to draw only every second image from your imagetable, set `frameStep` to 2.
+
+***
+
+## `flip` (_0_ or _1_ or _2_ or _3_) [optional]
+Default value is 0 (unflipped).  
+Flips images to draw along the axes.  
+0 = `playdate.geometry.kUnflipped`  
+1 = `playdate.geometry.kFlippedX`  
+2 = `playdate.geometry.kFlippedY`  
+3 = `playdate.geometry.kFlippedXY`
+
+***
+
+## `xScale`, `yScale` (_number_) [optional]
+Default value is _1_.  
+Scale for horizontal, vertical axis.
+
+***
+
+## `nextAnimation` (_string_) [optional]
+Default value is _nil_.  
+Name of the existing animation state to switch to automatically after this animation ends.  
+If `nextAnimation` is set and `loop` is not set, then `loop` will be set to _false_ by default.  
+If `nextAnimation` is not provided and `loop` is not endless then after animation ends `:stopAnimation()` will be called.
+
+***
+
+## `frames` (_table of integers_) [optional]
+If you provide the table with indexes then the animation will draw frames of these indexes.  
+Useful for cases when you need to build a state with frames that are not sequential.  
+If set, `firstFrameIndex` and `framesCount` will use the `frames` table, not the original imagetable for indexing.
