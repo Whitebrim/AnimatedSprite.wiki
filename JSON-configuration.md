@@ -10,7 +10,6 @@ You can store states in JSON file in the project [example_2A](https://github.com
     },
     {
         "name":"idle",
-        "frames":[1, 2, 3, 7, 8, 13, 14, 15],
         "firstFrameIndex": 1,
         "framesCount": 20,
         "animationStartingFrame": 1,
@@ -22,6 +21,7 @@ You can store states in JSON file in the project [example_2A](https://github.com
         "flip": 0,
         "xScale": 1,
         "yScale": 1,
+        "frames":[1, 2, 3, 7, 8, 13, 14, 15],
         "nextAnimation": "state name"
     }
 ]
