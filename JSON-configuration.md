@@ -1,4 +1,4 @@
-You can store states in JSON file in the project [example_2A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_2A).
+You can store states in JSON file in the project ([example_2A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_2A)).
 
 ## JSON file structure
 
