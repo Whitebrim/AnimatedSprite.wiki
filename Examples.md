@@ -1,5 +1,6 @@
 ## example_1A
-Basic initialisation.
+Basic initialisation.  
+See [this page](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters) for all available parameters.  
 ```lua
 sprite = AnimatedSprite.new(imagetable) -- Creating AnimatedSprite instance
 sprite:addState("idle", 1, 5, {tickStep = 2}) -- Adding custom animation state
