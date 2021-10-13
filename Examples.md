@@ -107,3 +107,11 @@ sprite.states.idle.flip = gfx.kImageFlippedXY
 sprite.states["idle"].onFrameChangedEvent = function (self) print(self._currentFrame) end
 sprite:playAnimation()
 ```
+
+## example_3C
+If your state can transit to several other states, then you can write it's behaviour logic in the [`onAnimationEndEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onAnimationEndEvent)
+```lua
+sprite.states["stand up"].onAnimationEndEvent = function ()
+    sprite:changeState(sprite.jumping and "fall idle" or "run")
+end
+```
