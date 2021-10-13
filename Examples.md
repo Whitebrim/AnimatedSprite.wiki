@@ -109,7 +109,7 @@ sprite:playAnimation()
 ```
 
 ## example_3C
-If your state can transit to several other states, then you can write it's behaviour logic in the [`onAnimationEndEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onAnimationEndEvent)
+If your state can transit to several other states, then you can write it's behaviour logic in the [`onAnimationEndEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onanimationendeventself)
 ```lua
 sprite.states["stand up"].onAnimationEndEvent = function ()
     sprite:changeState(sprite.jumping and "fall idle" or "run")
