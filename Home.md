@@ -1,7 +1,7 @@
 AnimatedSprite is class inherited from the `Sprite` class, so it contains all sprite behaviour.  
 On top of that AnimatedSprite provides automatically drawing imagetables, animation finite state machine, json animation configuration.
 
-## Basics
+# Basics
 To create animated sprite you need:
 
 1. Create AnimatedSprite instance
@@ -10,7 +10,7 @@ To create animated sprite you need:
 
 See [example_1A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1A) for the concrete example.
 
-## More detailed description
+# More detailed description
 
 AnimatedSprite is an extension for Playdate's sprite class. It handles all animation stuff.  
 **You don't need to know when and how to update the sprite's image - just configure states and play the animation.**  
@@ -21,7 +21,7 @@ To create an animated sprite, you need to call `AnimatedSprite.new(imagetable, [
 If you want to configure the animation - add states, then play the animation.  
 If you add more than 1 state, the first one you add will be used as default state and when you call `:playAnimation()` the animation will start from that state.  
 
-## Adding states
+# Adding states
 
 Use `:addState(name, [startFrame], [endFrame], [params], [animate])` to add animation states to the finite state machine ([example_1A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1A), [example_1B](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1B), [example_1C](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1C)).  
 The first added state will be used as default to play animation from.  
@@ -34,7 +34,7 @@ Don't confuse `.defaultState` (`:setDefaultState(name)`) **variable** and `.stat
 * .defaultState is a string field that **contains the state name** of the state to play animation from **at the first start** or after animation reset (`:stopAnimetion()`).
 * .states.default table contains **default values** for all animation states. If you add a new animation and don't specify any parameter, its value is taken from the default table.
 
-## Controlling flow of the animation
+# Controlling flow of the animation
 
 * To **play** the animation - call `:playAnimation()`  
 * To **pause** the animation - call `:pauseAnimation()`  
