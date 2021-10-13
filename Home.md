@@ -1,5 +1,5 @@
 AnimatedSprite is class inherited from the `Sprite` class, so it contains all sprite behaviour.  
-On top of that AnimatedSprite provides automatically drawing imagetables, animation finite state machine, json animation configuration.
+On top of that AnimatedSprite provides automatically drawing imagetables, animation finite state machine, [json](https://github.com/Whitebrim/AnimatedSprite/wiki/JSON-configuration) animation configuration.
 
 # Basics
 To create animated sprite you need:
