@@ -6,7 +6,7 @@ Name of the state, should be unique, used as id.
 ## `firstFrameIndex` (_integer_ or _string_) [optional]
 Index of the first frame in the imagetable. **Indexing starts from 1!**  
 If initialised with _string_ (name of the state), firstFrameIndex will be the next frame after the last frame from that state.  
-In this case if there are any changes in the imagetable structure, then only the [`framesCount`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#framesCount (integer) [optional]) field of the changed states need to be updated in the json config.
+In this case if there are any changes in the imagetable structure, then only the [`framesCount`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#framescount-integer-optional) field of the changed states need to be updated in the json config.
 
 ***
 
