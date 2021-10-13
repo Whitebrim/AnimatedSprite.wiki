@@ -10,7 +10,7 @@ To create animated sprite you need:
 
 See [example_1A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1A) for the concrete example.
 
-## More detailed description:
+## More detailed description
 
 AnimatedSprite is an extension for Playdate's sprite class. It handles all animation stuff.  
 **You don't need to know when and how to update the sprite's image - just configure states and play the animation.**  
