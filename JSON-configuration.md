@@ -29,7 +29,7 @@ You can store states in JSON file in the project [example_2A](https://github.com
 
 Changing the `default` state is optional: It contains default values for all states.  
 Values from `default` state will be used if they're not overwritten in a state.  
-For example, if all your states need `tickStep` to be 3, you can just set `states.default.tickStep` to 3 before adding states or change `default` state in json config as shown above.  
+For example, if all your states need [`tickStep`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#tickstep-number-optional) to be 3, you can just set `states.default.tickStep` to 3 before adding states or change `default` state in json config as shown above.  
 All values are optional besides `"name"`. If the value is not overwritten, the state will be assigned with the value from the `default` state.
 
 The only difference between json load and `:addState(...)` is that  
