@@ -42,3 +42,26 @@ Don't confuse `.defaultState` (`:setDefaultState(name)`) **variable** and `.stat
 * You can call `:toggleAnimation()` to **toggle** between **play** and **pause**.  
 * If you need to **reset** your animation - call `:stopAnimation()`. This will **reset** all animation variables as if animation wasn't played before.  
 Then you can call `:playAnimation()` to start the animation from the default state.  
+
+# List of public functions that you will be using
+
+```lua
+.new(imagetable, [states], [animate]) / AnimatedSprite(imagetable, [states], [animate]) -- Create new animation sprite instance
+
+:playAnimation() -- Play the animation
+:pauseAnimation() -- Pause the animation
+:toggleAnimation() -- Toggle between play and pause
+:stopAnimation() -- Reset the animation
+
+:addState(name, [startFrame], [endFrame], [params], [animate]) -- Add a new state to the finite state machine
+.loadStates(path) -- Get the configuration table from the JSON file
+:setStates(states, [animate], [defaultState]) -- Initialise the finite machine with the configuration table [states]
+:getLocalStates() -- Get the table of the finite machine states
+:copyLocalStates() -- Get the copy of the state table to initialise other animated sprites
+:changeState(name, [instant]) -- Change current state in the finite state machine to the [name] state
+:forceNextAnimation([instant]) -- Only used when the next animation is unknown, otherwise use :changeState(name)
+:setDefaultState(name) -- You can change the default state. The animation will start from this state after the first call of :playAnimation()
+:printAllStates() -- Debug print of the finite state machine states
+
+:updateAnimation() -- Called by default in the :update() function. Invoke manually to move the animation to the next frame.
+```
