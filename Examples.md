@@ -33,14 +33,14 @@ Pass `nil` if you want your animation state to play from the first frame to the 
 Alternatively you can just change `states.default` state as shown in [example_3A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_3A) or manually by changing `sprite.states.default`'s values.
 ```lua
 sprite = AnimatedSprite.new(imagetable)
-sprite:addState("idle", nil, nil, {tickStep = 2}, true) -- "True" states for autoplay, substitutes :playAnimation()
+sprite:addState("idle", nil, nil, {tickStep = 2}, true) -- "True" stands for autoplay, substitutes :playAnimation()
 ```
 
 ## example_2A
 **Best practice.** Using states from configuration json file.
 ```lua
 local states = AnimatedSprite.loadStates("path")
-sprite = AnimatedSprite.new(imagetable, states, true) -- "True" states for autoplay, substitutes :playAnimation()
+sprite = AnimatedSprite.new(imagetable, states, true) -- "True" stands for autoplay, substitutes :playAnimation()
 ```
 
 ## example_2B
@@ -63,7 +63,7 @@ sprite:playAnimation()
 ## example_2D
 One line initialisation.
 ```lua
-sprite = AnimatedSprite.new(imagetable, AnimatedSprite.loadStates("path"), true) -- "True" states for autoplay, substitutes :playAnimation()
+sprite = AnimatedSprite.new(imagetable, AnimatedSprite.loadStates("path"), true) -- "True" stands for autoplay, substitutes :playAnimation()
 ```
 
 ## example_3A
