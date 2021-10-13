@@ -1,4 +1,4 @@
-### example_1A
+## example_1A
 Basic initialisation.
 ```lua
 sprite = AnimatedSprite.new(imagetable) -- Creating AnimatedSprite instance
@@ -6,7 +6,7 @@ sprite:addState("idle", 1, 5, {tickStep = 2}) -- Adding custom animation state
 sprite:playAnimation() -- Playing the animation
 ```
 
-### example_1B
+## example_1B
 You can overwrite the sprite's `:update()` function. If you do so, don't forget to call `updateAnimation()` in `:update()`.
 ```lua
 sprite = AnimatedSprite.new(imagetable)
@@ -27,7 +27,7 @@ end
 sprite:playAnimation()
 ```
 
-### example_1C
+## example_1C
 Pass `nil` if you want your animation state to play from the first frame to the last frame of the imagetable, but you want to configure playback.  
 Alternatively you can just change `states.default` state as shown in [example_3A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_3A) or manually by changing `sprite.states.default`'s values.
 ```lua
@@ -35,14 +35,14 @@ sprite = AnimatedSprite.new(imagetable)
 sprite:addState("idle", nil, nil, {tickStep = 2}, true) -- "True" states for autoplay, substitutes :playAnimation()
 ```
 
-### example_2A
+## example_2A
 **Best practice.** Using states from configuration json file.
 ```lua
 local states = AnimatedSprite.loadStates("path")
 sprite = AnimatedSprite.new(imagetable, states, true) -- "True" states for autoplay, substitutes :playAnimation()
 ```
 
-### example_2B
+## example_2B
 You can start the animation later after initialising sprite.
 ```lua
 local states = AnimatedSprite.loadStates("path")
@@ -50,7 +50,7 @@ sprite = AnimatedSprite.new(imagetable, states)
 sprite:playAnimation()
 ```
 
-### example_2C
+## example_2C
 You can set up states later after initialising sprite.
 ```lua
 local states = AnimatedSprite.loadStates("path")
@@ -59,13 +59,13 @@ sprite:setStates(states)
 sprite:playAnimation()
 ```
 
-### example_2D
+## example_2D
 One line initialisation.
 ```lua
 sprite = AnimatedSprite.new(imagetable, AnimatedSprite.loadStates("path"), true) -- "True" states for autoplay, substitutes :playAnimation()
 ```
 
-### example_3A
+## example_3A
 Only `"default"` state can be partly updated, other states will be fully overwritten when using `:setStates`.  
 If you want to update some values, please refer to them directly ([example_3B](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_3B)).
 ```lua
@@ -96,7 +96,7 @@ sprite:setStates({
 }, true, "run")
 ```
 
-### example_3B
+## example_3B
 You can directly change values in states on the go.
 ```lua
 local states = AnimatedSprite.loadStates("path")
