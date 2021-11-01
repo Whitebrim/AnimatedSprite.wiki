@@ -46,7 +46,7 @@ Then you can call `:playAnimation()` to start the animation from the default sta
 # List of public functions that you will be using
 
 ```lua
-.new(imagetable, [states], [animate]) / AnimatedSprite(imagetable, [states], [animate]) -- Create new animation sprite instance
+AnimatedSprite.new(imagetable, [states], [animate]) / AnimatedSprite(imagetable, [states], [animate]) -- Create new animation sprite instance
 
 :playAnimation() -- Play the animation
 :pauseAnimation() -- Pause the animation
