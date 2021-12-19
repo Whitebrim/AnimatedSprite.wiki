@@ -47,7 +47,7 @@ Then you can call `:playAnimation()` to start the animation from the default sta
 
 * If you want to flip all states in your animated sprite (e.g., your 2D character need to be flipped when it's walking left) you can chage your sprite's `.globalFlip`.  
 This global flip value will be added on top of each state's local flip, so if local flip is "FlipX" and global flip is "FlipX" then sprite wont be flipped at all. (-1 * -1 = 1)
-* If you set your's state's config parameter to _nil_ or don't specify parameter then it'll be streamed from `.states.default`.  
+* If you set your's state's config parameter to _nil_ or don't specify parameter then it'll be taken from `.states.default`.  
 If you will change `.states.default`'s values it'll affect all states that didn't specify this parameters. This will work even during animations.
 
 # List of public functions that you will be using
