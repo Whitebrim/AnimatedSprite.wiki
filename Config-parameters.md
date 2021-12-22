@@ -121,5 +121,5 @@ Guaranteed to be called after [`onLoopFinishedEvent`](https://github.com/Whitebr
 ***
 
 ## `onStateChangedEvent(self)`
-The event that will be triggered after the animation state changes.  
+The event that will be triggered after the animation state changes. It indicates that this state is about to start playing. Called before the first onFrameChanged event.  
 Guaranteed to be called after [`onAnimationEndEvent`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#onanimationendeventself).
