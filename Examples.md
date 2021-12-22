@@ -104,7 +104,7 @@ local states = AnimatedSprite.loadStates("path")
 sprite = AnimatedSprite.new(imagetable, states)
 sprite.states.default.tickStep = 4
 sprite.states.idle.flip = gfx.kImageFlippedXY
-sprite.states["idle"].onFrameChangedEvent = function (self) print(self._currentFrame) end
+sprite.states.idle.onFrameChangedEvent = function (self) print(self._currentFrame) end
 sprite:playAnimation()
 ```
 
