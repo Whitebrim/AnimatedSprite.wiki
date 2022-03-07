@@ -115,3 +115,9 @@ sprite.states["stand up"].onAnimationEndEvent = function ()
     sprite:changeState(sprite.jumping and "fall idle" or "run")
 end
 ```
+Or make use of `self` argument that is automatically sent for all events:
+```lua
+sprite.states["stand up"].onAnimationEndEvent = function (self)
+    self:changeState(self.jumping and "fall idle" or "run")
+end
+```
