@@ -4,6 +4,7 @@ On top of that AnimatedSprite provides automatically drawing imagetables, animat
 # Basics
 To create animated sprite you need:
 
+0. If you haven't already, add this line `playdate.graphics.sprite.update()` to the `playdate.update()` function
 1. Create AnimatedSprite instance
 2. Add animation state
 3. Play the animation
