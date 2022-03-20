@@ -67,8 +67,8 @@ AnimatedSprite.new(imagetable, [states], [animate]) / AnimatedSprite(imagetable,
 :setStates(states, [animate], [defaultState]) -- Initialise the finite machine with the configuration table [states]
 :getLocalStates() -- Get the table of the finite machine states
 :copyLocalStates() -- Get the copy of the state table to initialise other animated sprites
-:changeState(name, [instant]) -- Change current state in the finite state machine to the [name] state
-:forceNextAnimation([instant]) -- Only used when the next animation is unknown, otherwise use :changeState(name)
+:changeState(name, [play]) -- Change current state in the finite state machine to the [name] state
+:forceNextAnimation([instant], [state]) -- Used to change state to the next animation (from current state's nextAnimation param) or to the specified state now or in the end of the current animation loop.
 :setDefaultState(name) -- You can change the default state. The animation will start from this state after the first call of :playAnimation()
 :printAllStates() -- Debug print of the finite state machine states
 :getCurrentFrameIndex() -- Get current displayed frame imagetable index
