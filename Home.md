@@ -72,6 +72,7 @@ AnimatedSprite.new(imagetable, [states], [animate]) / AnimatedSprite(imagetable,
 :setDefaultState(name) -- You can change the default state. The animation will start from this state after the first call of :playAnimation()
 :printAllStates() -- Debug print of the finite state machine states
 :getCurrentFrameIndex() -- Get current displayed frame imagetable index
+.currentState -- String field contains current state name
 
 :updateAnimation() -- Called by default in the :update() function. Invoke manually to move the animation to the next frame.
 ```
