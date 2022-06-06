@@ -22,7 +22,7 @@ You can store states in JSON file in the project ([example_2A](https://github.co
         "xScale": 1,
         "yScale": 1,
         "frames":[1, 2, 3, 7, 8, 13, 14, 15],
-        "nextAnimation": "state name"
+        "nextAnimation": "OptionalSecondState"
     },
     {
         "name":"OptionalSecondState",
