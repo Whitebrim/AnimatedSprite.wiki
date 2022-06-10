@@ -7,12 +7,16 @@ sprite:addState("idle", 1, 5, {tickStep = 2}) -- Adding custom animation state
 sprite:playAnimation() -- Playing the animation
 ```
 
+• Here `1` is index of first frame from the imagetable to be used in the animation, `5` is index of the last frame from the imagetable. Animation will be sequential between this two frames, i.e. 1-2-3-4-5-1...  
+• For yoyo effect (1-2-3-4-5-4-3-2-1-2...) you can use [yoyo](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#yoyo-boolean-optional) param.  
+• For not sequential frames take a look to [frames](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#frames-table-of-integers-optional) param.
+
 ## example_1B
 You can overwrite the sprite's `:update()` function. If you do so, don't forget to call `updateAnimation()` in `:update()`.
 ```lua
 sprite = AnimatedSprite.new(imagetable)
 sprite:addState("idle", 1, 5, {tickStep = 2})
-sprite:addState("appear", 6, nil, {tickStep = 2, nextAnimation = "idle"}).asDefault()
+sprite:addState("appear", 6, nil, {tickStep = 2, nextAnimation = "idle"}).asDefault() -- nil can be passed to represent last frame of the imagetable
 
 function sprite:update()
     local newX = sprite.x + 1
