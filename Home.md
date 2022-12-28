@@ -40,6 +40,7 @@ Don't confuse `.defaultState` (`:setDefaultState(name)`) **variable** and `.stat
 
 * To **play** the animation - call `:playAnimation()`  
 * To **pause** the animation - call `:pauseAnimation()`  
+* To **resume** the animation after pausing - call `:resumeAnimation()`  
 * You can call `:toggleAnimation()` to **toggle** between **play** and **pause**.  
 * If you need to **reset** your animation - call `:stopAnimation()`. This will **reset** all animation variables as if animation wasn't played before.  
 Then you can call `:playAnimation()` to start the animation from the default state.  
@@ -59,6 +60,7 @@ AnimatedSprite.new(imagetable, [states], [animate]) / AnimatedSprite(imagetable,
 
 :playAnimation() -- Play the animation
 :pauseAnimation() -- Pause the animation
+:resumeAnimation() -- Resume the animation after pausing
 :toggleAnimation() -- Toggle between play and pause
 :stopAnimation() -- Reset the animation
 
