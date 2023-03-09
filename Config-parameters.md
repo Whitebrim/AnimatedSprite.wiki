@@ -91,7 +91,7 @@ If `nextAnimation` is not provided and [`loop`](https://github.com/Whitebrim/Ani
 ## `frames` (_table of integers_) [optional]
 If you provide the table with indexes then the animation will draw frames of these indexes.  
 Useful for cases when you need to build a state with frames that are not sequential.  
-If set, [`firstFrameIndex`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#firstframeindex-integer-or-string-optional) and [`framesCount`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#framesCount-integer-optional) will use the [`frames`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#frames-table-of-integers-optional) table, not the original imagetable for indexing.
+If set, [`firstFrameIndex`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#firstframeindex-integer-or-string-optional), [`framesCount`](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#framesCount-integer-optional), `[startFrame]` and `[endFrame]` arguments of `:addState` function will do nothing.
 ***
 <br>
 
