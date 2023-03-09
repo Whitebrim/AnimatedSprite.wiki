@@ -17,9 +17,10 @@ AnimatedSprite is an extension for Playdate's sprite class. It handles all anima
 **You don't need to know when and how to update the sprite's image - just configure states and play the animation.**  
 
 To create an animated sprite, you need to call `AnimatedSprite.new(imagetable, [states, [animate]])`.  
+**!! Imagetable can be send as path to the imagetable file or as an actual imagetable if you need to create several AnimatedSprites (not to load imagetable every time).**  
 > _**Imagetable**_ is Playdate's structure that is created using `playdate.graphics.imagetable.new`. This can be used to import image tables in a variety of formats: **GIF**, **sequential image table** and **matrix image table**. _Read Playdate Docs for more info._
 
-If you want to configure the animation - add states, then play the animation.  
+If you want to configure the animation - first add states, then play the animation.  
 If you add more than 1 state, the first one you add will be used as default state and when you call `:playAnimation()` the animation will start from that state.  
 
 # Adding states
