@@ -2,11 +2,12 @@
 Basic initialisation.  
 See [this page](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters) for all available parameters.  
 ```lua
-sprite = AnimatedSprite.new(imagetable) -- Creating AnimatedSprite instance
+sprite = AnimatedSprite.new(imagetable) -- Creating AnimatedSprite instance (imagetable or path)
 sprite:addState("idle", 1, 5, {tickStep = 2}) -- Adding custom animation state
 sprite:playAnimation() -- Playing the animation
 ```
 
+• You can use loaded imagetable or imagetable path (string). If you use the same imagetable at least twice, it's highly recommended to cache it and don't use path to load each time.  
 • Here `1` is index of first frame from the imagetable to be used in the animation, `5` is index of the last frame from the imagetable. Animation will be sequential between this two frames, i.e. 1-2-3-4-5-1...  
 • For yoyo effect (1-2-3-4-5-4-3-2-1-2...) you can use [yoyo](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#yoyo-boolean-optional) param.  
 • For not sequential frames take a look to [frames](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters#frames-table-of-integers-optional) param.
