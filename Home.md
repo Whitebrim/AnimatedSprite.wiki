@@ -34,7 +34,7 @@ There's always the `"default"` state that contains default values for all states
 It will play animation from the first frame to the last and **loop infinitely**, changing frames on every `update()` call, with **no scaling**, **no flipping**.
 
 Don't confuse `.defaultState` (`:setDefaultState(name)`) **variable** and `.states.default` **table**:
-* .defaultState is a string field that **contains the state name** of the state to play animation from **at the first start** or after animation reset (`:stopAnimetion()`).
+* .defaultState is a string field that **contains the state name** of the state to play animation from **at the first start** or after animation reset (`:stopAnimation()`).
 * .states.default table contains **default values** for all animation states. If you add a new animation and don't specify any parameter, its value is taken from the default table.
 
 # Controlling flow of the animation
