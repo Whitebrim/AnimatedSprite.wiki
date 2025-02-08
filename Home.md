@@ -28,7 +28,10 @@ If you add more than 1 state, the first one you add will be used as default stat
 Use `:addState(name, [startFrame], [endFrame], [params], [animate])` to add animation states to the finite state machine ([example_1A](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1A), [example_1B](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1B), [example_1C](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1C)).  
 See [this page](https://github.com/Whitebrim/AnimatedSprite/wiki/Config-parameters) for all available parameters.  
 The first added state will be used as default to play animation with.  
-If you want another state to be the default, you can type `.asDefault()` after adding this state ([example_1B](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1B)), or separately call `:setDefaultState(stateName)`.  
+If you want another state to be the default (default state's settings are used for other states if those settings were not set by them), you can type `.asDefault()` after adding this state ([example_1B](https://github.com/Whitebrim/AnimatedSprite/wiki/Examples#example_1B)), or separately call `:setDefaultState(stateName)`.  
+
+> [!CAUTION]
+> **Under no circumstances you must name your state "default".**
 
 There's always the `"default"` state that contains default values for all states. **If you don't add any states** this default state will be used.  
 It will play animation from the first frame to the last and **loop infinitely**, changing frames on every `update()` call, with **no scaling**, **no flipping**.
